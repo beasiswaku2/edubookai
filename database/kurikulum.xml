@@ -1,0 +1,561 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kurikulum>
+  <kelas level="1">
+    <nama>Kelas 1 SD</nama>
+    <mata_pelajaran>
+      <mapel kode="bind">
+        <nama>Bahasa Indonesia</nama>
+        <topik>
+          <item>Mengenal huruf dan bunyi</item>
+          <item>Membaca suku kata dan kata sederhana</item>
+          <item>Menulis huruf dan kata</item>
+          <item>Mendengarkan cerita pendek</item>
+          <item>Bercerita pengalaman sehari-hari</item>
+          <item>Mengenal kosakata baru</item>
+        </topik>
+      </mapel>
+      <mapel kode="mtk">
+        <nama>Matematika</nama>
+        <topik>
+          <item>Mengenal bilangan 1-100</item>
+          <item>Penjumlahan sederhana (1-20)</item>
+          <item>Pengurangan sederhana (1-20)</item>
+          <item>Mengenal bangun datar sederhana</item>
+          <item>Membandingkan bilangan (lebih besar, lebih kecil)</item>
+          <item>Mengenal satuan waktu (jam)</item>
+          <item>Mengenal mata uang</item>
+        </topik>
+      </mapel>
+      <mapel kode="ipa">
+        <nama>IPA</nama>
+        <topik>
+          <item>Mengenal anggota tubuh</item>
+          <item>Mengenal panca indera</item>
+          <item>Mengenal hewan dan tumbuhan di sekitar</item>
+          <item>Mengenal benda di sekitar</item>
+          <item>Cuaca dan musim</item>
+        </topik>
+      </mapel>
+      <mapel kode="ips">
+        <nama>IPS</nama>
+        <topik>
+          <item>Mengenal diri sendiri dan keluarga</item>
+          <item>Mengenal lingkungan rumah</item>
+          <item>Mengenal lingkungan sekolah</item>
+          <item>Mengenal aturan di rumah dan sekolah</item>
+        </topik>
+      </mapel>
+      <mapel kode="pai">
+        <nama>Pendidikan Agama Islam</nama>
+        <topik>
+          <item>Mengenal huruf hijaiyah</item>
+          <item>Menghafal surat pendek</item>
+          <item>Mengenal rukun Islam</item>
+          <item>Mengenal rukun Iman</item>
+          <item>Adab sehari-hari</item>
+        </topik>
+      </mapel>
+      <mapel kode="pkn">
+        <nama>PKn</nama>
+        <topik>
+          <item>Mengenal Pancasila</item>
+          <item>Mengenal simbol negara</item>
+          <item>Mengenal aturan di sekolah</item>
+          <item>Hidup rukun</item>
+        </topik>
+      </mapel>
+      <mapel kode="sbdp">
+        <nama>Seni Budaya dan Prakarya</nama>
+        <topik>
+          <item>Menggambar sederhana</item>
+          <item>Mewarnai</item>
+          <item>Menyanyi lagu anak</item>
+          <item>Membuat prakarya sederhana</item>
+        </topik>
+      </mapel>
+      <mapel kode="pjok">
+        <nama>PJOK</nama>
+        <topik>
+          <item>Gerak dasar lokomotor</item>
+          <item>Gerak dasar non-lokomotor</item>
+          <item>Gerak dasar manipulatif</item>
+          <item>Kebersihan diri</item>
+        </topik>
+      </mapel>
+    </mata_pelajaran>
+  </kelas>
+
+  <kelas level="2">
+    <nama>Kelas 2 SD</nama>
+    <mata_pelajaran>
+      <mapel kode="bind">
+        <nama>Bahasa Indonesia</nama>
+        <topik>
+          <item>Membaca lancar kalimat sederhana</item>
+          <item>Menulis kalimat sederhana</item>
+          <item>Mendengarkan dan menceritakan kembali</item>
+          <item>Mengenal tanda baca</item>
+          <item>Membuat puisi sederhana</item>
+        </topik>
+      </mapel>
+      <mapel kode="mtk">
+        <nama>Matematika</nama>
+        <topik>
+          <item>Bilangan sampai 500</item>
+          <item>Penjumlahan dan pengurangan sampai 500</item>
+          <item>Perkalian dasar (1-5)</item>
+          <item>Pembagian dasar (1-5)</item>
+          <item>Pengukuran panjang (cm, m)</item>
+          <item>Pengukuran berat (gram, kg)</item>
+          <item>Mengenal pecahan sederhana</item>
+        </topik>
+      </mapel>
+      <mapel kode="ipa">
+        <nama>IPA</nama>
+        <topik>
+          <item>Pertumbuhan makhluk hidup</item>
+          <item>Sumber energi</item>
+          <item>Perubahan wujud benda</item>
+          <item>Siklus air sederhana</item>
+        </topik>
+      </mapel>
+      <mapel kode="ips">
+        <nama>IPS</nama>
+        <topik>
+          <item>Peran keluarga</item>
+          <item>Lingkungan sekitar</item>
+          <item>Pekerjaan di sekitar kita</item>
+          <item>Kerjasama di lingkungan</item>
+        </topik>
+      </mapel>
+      <mapel kode="pai">
+        <nama>Pendidikan Agama Islam</nama>
+        <topik>
+          <item>Membaca Al-Quran (Iqro)</item>
+          <item>Menghafal surat pendek</item>
+          <item>Tata cara wudhu</item>
+          <item>Tata cara sholat</item>
+          <item>Akhlak terpuji</item>
+        </topik>
+      </mapel>
+      <mapel kode="pkn">
+        <nama>PKn</nama>
+        <topik>
+          <item>Musyawarah</item>
+          <item>Hidup rukun di masyarakat</item>
+          <item>Mengenal keberagaman</item>
+        </topik>
+      </mapel>
+      <mapel kode="sbdp">
+        <nama>Seni Budaya dan Prakarya</nama>
+        <topik>
+          <item>Menggambar ekspresif</item>
+          <item>Kolase</item>
+          <item>Menyanyi dan bermusik</item>
+          <item>Prakarya dari bahan alam</item>
+        </topik>
+      </mapel>
+      <mapel kode="pjok">
+        <nama>PJOK</nama>
+        <topik>
+          <item>Variasi gerak dasar</item>
+          <item>Senam sederhana</item>
+          <item>Permainan tradisional</item>
+          <item>Pola hidup sehat</item>
+        </topik>
+      </mapel>
+    </mata_pelajaran>
+  </kelas>
+
+  <kelas level="3">
+    <nama>Kelas 3 SD</nama>
+    <mata_pelajaran>
+      <mapel kode="bind">
+        <nama>Bahasa Indonesia</nama>
+        <topik>
+          <item>Membaca pemahaman</item>
+          <item>Menulis paragraf</item>
+          <item>Mengenal jenis kata (kata benda, kerja, sifat)</item>
+          <item>Menulis surat sederhana</item>
+          <item>Membuat ringkasan cerita</item>
+        </topik>
+      </mapel>
+      <mapel kode="mtk">
+        <nama>Matematika</nama>
+        <topik>
+          <item>Bilangan sampai 10.000</item>
+          <item>Perkalian dan pembagian sampai 100</item>
+          <item>Pecahan sederhana</item>
+          <item>Bangun datar (persegi, persegi panjang, segitiga)</item>
+          <item>Keliling bangun datar</item>
+          <item>Pengukuran waktu</item>
+          <item>Pengolahan data sederhana</item>
+        </topik>
+      </mapel>
+      <mapel kode="ipa">
+        <nama>IPA</nama>
+        <topik>
+          <item>Ciri-ciri makhluk hidup</item>
+          <item>Penggolongan hewan</item>
+          <item>Penggolongan tumbuhan</item>
+          <item>Sifat-sifat benda</item>
+          <item>Gerak benda</item>
+          <item>Sumber daya alam</item>
+        </topik>
+      </mapel>
+      <mapel kode="ips">
+        <nama>IPS</nama>
+        <topik>
+          <item>Lingkungan alam dan buatan</item>
+          <item>Denah dan peta sederhana</item>
+          <item>Kerjasama di masyarakat</item>
+          <item>Jual beli dan uang</item>
+        </topik>
+      </mapel>
+      <mapel kode="pai">
+        <nama>Pendidikan Agama Islam</nama>
+        <topik>
+          <item>Sifat-sifat Allah</item>
+          <item>Kisah Nabi</item>
+          <item>Sholat berjamaah</item>
+          <item>Menghafal doa sehari-hari</item>
+        </topik>
+      </mapel>
+      <mapel kode="pkn">
+        <nama>PKn</nama>
+        <topik>
+          <item>Sumpah Pemuda</item>
+          <item>Hak dan kewajiban</item>
+          <item>Norma di masyarakat</item>
+        </topik>
+      </mapel>
+      <mapel kode="sbdp">
+        <nama>Seni Budaya dan Prakarya</nama>
+        <topik>
+          <item>Seni rupa daerah</item>
+          <item>Seni musik daerah</item>
+          <item>Seni tari daerah</item>
+          <item>Prakarya dari bahan daur ulang</item>
+        </topik>
+      </mapel>
+      <mapel kode="pjok">
+        <nama>PJOK</nama>
+        <topik>
+          <item>Kombinasi gerak dasar</item>
+          <item>Senam lantai</item>
+          <item>Permainan bola kecil</item>
+          <item>Renang dasar</item>
+        </topik>
+      </mapel>
+    </mata_pelajaran>
+  </kelas>
+
+  <kelas level="4">
+    <nama>Kelas 4 SD</nama>
+    <mata_pelajaran>
+      <mapel kode="bind">
+        <nama>Bahasa Indonesia</nama>
+        <topik>
+          <item>Membaca intensif</item>
+          <item>Menulis karangan narasi</item>
+          <item>Menulis puisi</item>
+          <item>Diskusi dan presentasi</item>
+          <item>Mengenal kalimat majemuk</item>
+          <item>Menulis laporan sederhana</item>
+        </topik>
+      </mapel>
+      <mapel kode="mtk">
+        <nama>Matematika</nama>
+        <topik>
+          <item>Bilangan bulat</item>
+          <item>KPK dan FPB</item>
+          <item>Pecahan dan desimal</item>
+          <item>Luas dan keliling bangun datar</item>
+          <item>Statistika sederhana (rata-rata, modus)</item>
+          <item>Pengukuran sudut</item>
+          <item>Simetri dan pencerminan</item>
+        </topik>
+      </mapel>
+      <mapel kode="ipa">
+        <nama>IPA</nama>
+        <topik>
+          <item>Rangka dan otot manusia</item>
+          <item>Sistem pencernaan</item>
+          <item>Gaya dan gerak</item>
+          <item>Energi dan perubahannya</item>
+          <item>Bunyi dan sifatnya</item>
+          <item>Cahaya dan sifatnya</item>
+        </topik>
+      </mapel>
+      <mapel kode="ips">
+        <nama>IPS</nama>
+        <topik>
+          <item>Kerajaan Hindu-Buddha</item>
+          <item>Kerajaan Islam di Indonesia</item>
+          <item>Kegiatan ekonomi</item>
+          <item>Sumber daya alam Indonesia</item>
+          <item>Keragaman budaya Indonesia</item>
+        </topik>
+      </mapel>
+      <mapel kode="pai">
+        <nama>Pendidikan Agama Islam</nama>
+        <topik>
+          <item>Iman kepada kitab Allah</item>
+          <item>Kisah Nabi dan Rasul</item>
+          <item>Puasa Ramadhan</item>
+          <item>Zakat</item>
+        </topik>
+      </mapel>
+      <mapel kode="pkn">
+        <nama>PKn</nama>
+        <topik>
+          <item>Sistem pemerintahan</item>
+          <item>Globalisasi</item>
+          <item>Hak asasi manusia</item>
+        </topik>
+      </mapel>
+      <mapel kode="bing">
+        <nama>Bahasa Inggris</nama>
+        <topik>
+          <item>Greetings and introductions</item>
+          <item>Numbers and colors</item>
+          <item>Family members</item>
+          <item>Daily activities</item>
+          <item>Parts of the body</item>
+        </topik>
+      </mapel>
+      <mapel kode="info">
+        <nama>Informatika</nama>
+        <topik>
+          <item>Mengenal komputer dan komponennya</item>
+          <item>Menggunakan perangkat lunak sederhana</item>
+          <item>Berpikir komputasional dasar</item>
+          <item>Keamanan digital dasar</item>
+        </topik>
+      </mapel>
+      <mapel kode="sbdp">
+        <nama>Seni Budaya dan Prakarya</nama>
+        <topik>
+          <item>Seni rupa nusantara</item>
+          <item>Seni musik nusantara</item>
+          <item>Prakarya teknologi sederhana</item>
+        </topik>
+      </mapel>
+      <mapel kode="pjok">
+        <nama>PJOK</nama>
+        <topik>
+          <item>Permainan bola besar</item>
+          <item>Atletik dasar</item>
+          <item>Senam irama</item>
+          <item>Budaya hidup sehat</item>
+        </topik>
+      </mapel>
+    </mata_pelajaran>
+  </kelas>
+
+  <kelas level="5">
+    <nama>Kelas 5 SD</nama>
+    <mata_pelajaran>
+      <mapel kode="bind">
+        <nama>Bahasa Indonesia</nama>
+        <topik>
+          <item>Menulis karangan deskripsi dan eksposisi</item>
+          <item>Membaca kritis</item>
+          <item>Drama dan teater</item>
+          <item>Menulis surat resmi</item>
+          <item>Resensi buku</item>
+        </topik>
+      </mapel>
+      <mapel kode="mtk">
+        <nama>Matematika</nama>
+        <topik>
+          <item>Operasi bilangan bulat</item>
+          <item>Pecahan campuran</item>
+          <item>Perbandingan dan skala</item>
+          <item>Bangun ruang (kubus, balok)</item>
+          <item>Volume dan luas permukaan</item>
+          <item>Jaring-jaring bangun ruang</item>
+          <item>Diagram dan grafik</item>
+        </topik>
+      </mapel>
+      <mapel kode="ipa">
+        <nama>IPA</nama>
+        <topik>
+          <item>Organ tubuh manusia</item>
+          <item>Sistem peredaran darah</item>
+          <item>Sistem pernapasan</item>
+          <item>Rantai makanan dan ekosistem</item>
+          <item>Siklus air</item>
+          <item>Magnet dan listrik sederhana</item>
+          <item>Tata surya</item>
+        </topik>
+      </mapel>
+      <mapel kode="ips">
+        <nama>IPS</nama>
+        <topik>
+          <item>Penjajahan Belanda dan Jepang</item>
+          <item>Proklamasi kemerdekaan</item>
+          <item>Peristiwa sekitar proklamasi</item>
+          <item>Tokoh perjuangan kemerdekaan</item>
+          <item>Interaksi manusia dan lingkungan</item>
+        </topik>
+      </mapel>
+      <mapel kode="pai">
+        <nama>Pendidikan Agama Islam</nama>
+        <topik>
+          <item>Iman kepada Rasul Allah</item>
+          <item>Kisah sahabat Nabi</item>
+          <item>Haji dan umrah</item>
+          <item>Akhlak terpuji dan tercela</item>
+        </topik>
+      </mapel>
+      <mapel kode="pkn">
+        <nama>PKn</nama>
+        <topik>
+          <item>NKRI dan keberagaman</item>
+          <item>Persatuan dan kesatuan</item>
+          <item>Kebebasan berorganisasi</item>
+        </topik>
+      </mapel>
+      <mapel kode="bing">
+        <nama>Bahasa Inggris</nama>
+        <topik>
+          <item>Simple present tense</item>
+          <item>Describing people and places</item>
+          <item>Hobbies and interests</item>
+          <item>Food and drinks</item>
+          <item>Directions and locations</item>
+        </topik>
+      </mapel>
+      <mapel kode="info">
+        <nama>Informatika</nama>
+        <topik>
+          <item>Algoritma dan pemrograman visual</item>
+          <item>Pengolahan data sederhana</item>
+          <item>Internet dan keamanan</item>
+          <item>Presentasi digital</item>
+        </topik>
+      </mapel>
+      <mapel kode="sbdp">
+        <nama>Seni Budaya dan Prakarya</nama>
+        <topik>
+          <item>Seni rupa terapan</item>
+          <item>Seni pertunjukan</item>
+          <item>Prakarya kreatif</item>
+        </topik>
+      </mapel>
+      <mapel kode="pjok">
+        <nama>PJOK</nama>
+        <topik>
+          <item>Permainan bola besar dan kecil</item>
+          <item>Atletik lanjutan</item>
+          <item>Senam</item>
+          <item>Aktivitas air</item>
+        </topik>
+      </mapel>
+    </mata_pelajaran>
+  </kelas>
+
+  <kelas level="6">
+    <nama>Kelas 6 SD</nama>
+    <mata_pelajaran>
+      <mapel kode="bind">
+        <nama>Bahasa Indonesia</nama>
+        <topik>
+          <item>Menulis karangan argumentasi</item>
+          <item>Membaca pemahaman lanjut</item>
+          <item>Pidato dan presentasi</item>
+          <item>Menulis laporan</item>
+          <item>Persiapan ujian</item>
+        </topik>
+      </mapel>
+      <mapel kode="mtk">
+        <nama>Matematika</nama>
+        <topik>
+          <item>Bilangan bulat dan pecahan lanjutan</item>
+          <item>Debit</item>
+          <item>Luas lingkaran</item>
+          <item>Volume bangun ruang lanjutan</item>
+          <item>Koordinat Kartesius</item>
+          <item>Pengolahan data dan statistika</item>
+          <item>Persiapan ujian</item>
+        </topik>
+      </mapel>
+      <mapel kode="ipa">
+        <nama>IPA</nama>
+        <topik>
+          <item>Perkembangbiakan makhluk hidup</item>
+          <item>Adaptasi makhluk hidup</item>
+          <item>Konduktor dan isolator</item>
+          <item>Campuran dan larutan</item>
+          <item>Rotasi dan revolusi bumi</item>
+          <item>Gerhana</item>
+          <item>Pelestarian lingkungan</item>
+        </topik>
+      </mapel>
+      <mapel kode="ips">
+        <nama>IPS</nama>
+        <topik>
+          <item>ASEAN</item>
+          <item>Globalisasi</item>
+          <item>Ekspor dan impor</item>
+          <item>Peran Indonesia di dunia internasional</item>
+          <item>Kenampakan alam dan buatan</item>
+        </topik>
+      </mapel>
+      <mapel kode="pai">
+        <nama>Pendidikan Agama Islam</nama>
+        <topik>
+          <item>Iman kepada Qada dan Qadar</item>
+          <item>Kisah Nabi Muhammad SAW</item>
+          <item>Muamalah dalam Islam</item>
+          <item>Akhlak mulia</item>
+        </topik>
+      </mapel>
+      <mapel kode="pkn">
+        <nama>PKn</nama>
+        <topik>
+          <item>Nilai-nilai Pancasila dalam kehidupan</item>
+          <item>Politik dan demokrasi</item>
+          <item>Peran warga negara</item>
+        </topik>
+      </mapel>
+      <mapel kode="bing">
+        <nama>Bahasa Inggris</nama>
+        <topik>
+          <item>Simple past tense</item>
+          <item>Reading comprehension</item>
+          <item>Writing short paragraphs</item>
+          <item>Vocabulary building</item>
+          <item>Conversation skills</item>
+        </topik>
+      </mapel>
+      <mapel kode="info">
+        <nama>Informatika</nama>
+        <topik>
+          <item>Pemrograman visual lanjutan</item>
+          <item>Pengolahan data dengan spreadsheet</item>
+          <item>Etika digital</item>
+          <item>Proyek digital sederhana</item>
+        </topik>
+      </mapel>
+      <mapel kode="sbdp">
+        <nama>Seni Budaya dan Prakarya</nama>
+        <topik>
+          <item>Apresiasi seni nusantara</item>
+          <item>Kreasi seni</item>
+          <item>Prakarya dan kewirausahaan dasar</item>
+        </topik>
+      </mapel>
+      <mapel kode="pjok">
+        <nama>PJOK</nama>
+        <topik>
+          <item>Permainan olahraga</item>
+          <item>Atletik</item>
+          <item>Senam dan aktivitas ritmik</item>
+          <item>Kesehatan reproduksi dasar</item>
+        </topik>
+      </mapel>
+    </mata_pelajaran>
+  </kelas>
+</kurikulum>
